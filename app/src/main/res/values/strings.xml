@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">Glimp</string>
+    <string name="splash_screen_description">Splash screen</string>
+    <string name="splash_screen_logo">Glimp</string>
+
+    <string name="ok">OK</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="error_dialog_title">Something went wrong</string>
+    <string name="ar_not_supported_title">AR not supported</string>
+    <string name="ar_not_supported_message">This device does not support the camera features Glimp needs.</string>
+    <string name="permissions_required_title">Permissions needed</string>
+    <string name="permissions_required_message">Camera and microphone access are required for Glimp. You can enable them in Settings.</string>
+    <string name="recording_insufficient_storage">Not enough storage to record. Free at least 1 GB and try again.</string>
+    <string name="video_load_failed">Video Load Failed</string>
+    <string name="shop_button">SHOP</string>
+    <string name="shop_url">https://glimp.app/shop</string>
+    <string name="shop_open_error">Something went wrong opening the shop. Please try again later.</string>
+
+    <string name="site_url">https://glimp.app</string>
+    <string name="info_popup_headline">Scan a photo.\nWatch it play.</string>
+    <string name="info_popup_body">Hold a page of your photobook in the camera. When Glimp finds the photo, the video plays on the page.</string>
+    <string name="info_popup_step1_num">01</string>
+    <string name="info_popup_step1_title">Open</string>
+    <string name="info_popup_step1_sub">a page</string>
+    <string name="info_popup_step2_num">02</string>
+    <string name="info_popup_step2_title">Hold</string>
+    <string name="info_popup_step2_sub">it still</string>
+    <string name="info_popup_step3_num">03</string>
+    <string name="info_popup_step3_title">Watch</string>
+    <string name="info_popup_step3_sub">it play</string>
+    <string name="info_popup_link">Make another at glimp.app</string>
+    <string name="info_popup_got_it">GOT IT</string>
+
+    <string name="record_button_content_description">Record AR experience</string>
+    <string name="recording_started">Recording started</string>
+    <string name="recording_stopped">Recording stopped</string>
+    <string name="recording_error">Recording failed</string>
+    <string name="recording_permission_required">Screen recording permission is required to record the AR experience.</string>
+
+    <string name="title_activity_preview">Preview Recording</string>
+    <string name="save_video">Save to gallery</string>
+    <string name="share_video">Share</string>
+    <string name="close_preview">Close</string>
+    <string name="video_saved">Video saved to gallery</string>
+    <string name="video_save_failed">Failed to save video</string>
+    <string name="saved">Saved</string>
+
+    <string name="accessibility_mic">Toggle Microphone</string>
+    <string name="accessibility_flash">Toggle Flash</string>
+    <string name="accessibility_info">App Information</string>
+</resources>

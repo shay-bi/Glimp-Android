@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "128168616723",
+    "project_id": "glimp-fa17d",
+    "storage_bucket": "glimp-fa17d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:128168616723:android:3156b8ca5e41e1d39bb0e6",
+        "android_client_info": {
+          "package_name": "com.shaybi.glimp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "128168616723-tcn4u17g0i1h7jd4t71er7k2jc5kep6i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9D-Ahs5hyw7TA6uvF8nGvJMq4qDO3AMk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "128168616723-tcn4u17g0i1h7jd4t71er7k2jc5kep6i.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "128168616723-9h3isfst8k61q04dsfo1ln76hudlados.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.Shaybi.Glimp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
