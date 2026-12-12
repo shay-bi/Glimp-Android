@@ -1,11 +1,18 @@
 .DS_Store
 .idea/
+*.iml
 
-# Android sample (keep root build/ — Vuforia SDK binaries)
-samples/**/Android/.gradle/
-samples/**/Android/build/
-samples/**/Android/app/build/
-samples/**/Android/local.properties
-samples/**/Android/.cxx/
-samples/**/Android/.externalNativeBuild/
-samples/**/*.iml
+# Android
+.gradle/
+local.properties
+**/build/
+/captures
+.externalNativeBuild
+.cxx
+app/release/
+*.apk
+*.aab
+*.ap_
+
+# Keep generated google-services in tree (needed to build). Do not commit secrets.
+# google-services.json is the Firebase client config, not a service account key.
